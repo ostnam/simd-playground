@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-criterion = "0.5.1"
+criterion = { version = "0.5.1", features = ["html_reports"] }
 quickcheck = "1.0.3"
 rand = "0.9.1"
 
@@ -14,4 +14,8 @@ harness = false
 
 [[bench]]
 name = "nucleotide"
+harness = false
+
+[[bench]]
+name = "b64"
 harness = false
